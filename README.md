@@ -1,3 +1,3 @@
 # Demo
 This is my first Repository
-Author - Gautam
+Author - Gautam Nahar
